@@ -9,6 +9,8 @@ const PRICING: Record<string, { input: number; output: number }> = {
   "gpt-4.1": { input: 2.0, output: 8.0 },
   "gpt-5": { input: 2.5, output: 15.0 },
   "gpt-5.4": { input: 2.5, output: 15.0 },
+  "deepseek-chat": { input: 0.27, output: 1.10 },
+  "deepseek-reasoner": { input: 0.55, output: 2.19 },
   default: { input: 0.5, output: 2.0 },
 };
 

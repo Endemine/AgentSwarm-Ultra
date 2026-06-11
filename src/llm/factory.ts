@@ -33,7 +33,8 @@ function resolveProviderKey(model: string, config: SwarmServerConfig): string {
     (model.startsWith("gpt-") ||
       model.startsWith("o1-") ||
       model.startsWith("o3-") ||
-      model.startsWith("o4-")) &&
+      model.startsWith("o4-") ||
+      model.startsWith("deepseek-")) &&
     config.providers.openai
   ) {
     return "openai";

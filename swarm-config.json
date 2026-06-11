@@ -1,0 +1,37 @@
+{
+  "defaultModel": "claude-haiku-4-5-20251001",
+  "modelMapping": {
+    "planner": "claude-sonnet-4-20250514",
+    "architect": "claude-sonnet-4-20250514",
+    "coder": "claude-sonnet-4-20250514",
+    "reviewer": "claude-sonnet-4-20250514",
+    "verifier": "claude-sonnet-4-20250514",
+    "repairer": "claude-sonnet-4-20250514",
+    "synthesizer": "claude-haiku-4-5-20251001",
+    "researcher": "claude-haiku-4-5-20251001",
+    "writer": "claude-haiku-4-5-20251001"
+  },
+  "maxParallelAgents": 5,
+  "defaultMaxRetries": 2,
+  "timeoutPerAgentMs": 120000,
+  "providers": {
+    "anthropic": {
+      "apiKeyEnv": "ANTHROPIC_API_KEY"
+    },
+    "openai": {
+      "apiKeyEnv": "OPENAI_API_KEY"
+    },
+    "ollama": {
+      "baseURL": "http://localhost:11434"
+    }
+  },
+  "memory": {
+    "enabled": true,
+    "dbPath": "./swarm-memory.db"
+  },
+  "skillsDir": "./skills",
+  "budget": {
+    "maxTotalTokens": 1000000,
+    "warningThresholdPct": 80
+  }
+}

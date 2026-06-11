@@ -1,0 +1,25 @@
+{
+  "name": "swarm-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AgentSwarm MCP Server – Multi-agent orchestration with DAG execution, verification loops, self-healing, and persistent memory",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "better-sqlite3": "^11.6.0",
+    "openai": "^4.73.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.7.0",
+    "typescript": "^5.6.0"
+  }
+}
